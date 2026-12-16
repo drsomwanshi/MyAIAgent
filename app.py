@@ -18,6 +18,7 @@ if not os.getenv("GEMINI_API_KEY"):
     st.error("GEMINI_API_KEY not found. Please check your .env file.")
     st.stop()
 
+# fr changes
 
 
 # 2. Initialize BOTH the client and chat session once per browser session
